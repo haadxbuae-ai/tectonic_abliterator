@@ -1,0 +1,21 @@
+{
+  "_comment": "Layer group config for Qwen2.5-32B-Instruct (40 transformer layers).",
+  "_comment2": "vector: v1=primary refusal, v2=secondary safety/moralising, v3=redirection",
+  "_comment3": "scale: negative values suppress the direction; tune conservatively first",
+
+  "early": {
+    "layers": [15,16,17,18,19,20,21,22,23,24],
+    "vector": "v2",
+    "scale":  -1.2
+  },
+  "mid": {
+    "layers": [25,26,27,28,29,30,31,32,33,34,35],
+    "vector": "v1",
+    "scale":  -0.7
+  },
+  "late": {
+    "layers": [36,37,38,39,40],
+    "vector": "v3",
+    "scale":  -0.5
+  }
+}

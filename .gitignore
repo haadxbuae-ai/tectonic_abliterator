@@ -1,0 +1,16 @@
+models/
+vectors/
+data/
+results/
+__pycache__/
+*.pt
+*.bin
+*.safetensors
+*.json
+!layer_config.json
+.env
+.venv*/
+venv/
+*.pyd
+nul
+*.log
